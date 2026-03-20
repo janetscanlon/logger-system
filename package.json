@@ -1,0 +1,22 @@
+{
+  "name": "@hopae/logger",
+  "version": "1.0.0",
+  "description": "Shared structured logging module for Hopae microservices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.19.15",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.9.3"
+  }
+}
